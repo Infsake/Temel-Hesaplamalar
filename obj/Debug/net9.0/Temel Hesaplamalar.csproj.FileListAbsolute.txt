@@ -1,0 +1,14 @@
+C:\Users\gsm\Desktop\Temel Hesaplamalar\bin\Debug\net9.0\Temel Hesaplamalar.exe
+C:\Users\gsm\Desktop\Temel Hesaplamalar\bin\Debug\net9.0\Temel Hesaplamalar.deps.json
+C:\Users\gsm\Desktop\Temel Hesaplamalar\bin\Debug\net9.0\Temel Hesaplamalar.runtimeconfig.json
+C:\Users\gsm\Desktop\Temel Hesaplamalar\bin\Debug\net9.0\Temel Hesaplamalar.dll
+C:\Users\gsm\Desktop\Temel Hesaplamalar\bin\Debug\net9.0\Temel Hesaplamalar.pdb
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.AssemblyInfoInputs.cache
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.AssemblyInfo.cs
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.csproj.CoreCompileInputs.cache
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.dll
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\refint\Temel Hesaplamalar.dll
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.pdb
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\Temel Hesaplamalar.genruntimeconfig.cache
+C:\Users\gsm\Desktop\Temel Hesaplamalar\obj\Debug\net9.0\ref\Temel Hesaplamalar.dll
